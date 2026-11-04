@@ -8,7 +8,7 @@
   "text.ae2things.disk_drives": "Lecteurs DISK ME",
   "command.ae2things.recover_success": "%s a récupéré un lecteur DISK avec l'UUID [%s].",
   "command.ae2things.recover_fail": "Échec de la récupération du lecteur DISK : l'UUID [%s] n'existe pas.",
-  "command.ae2things.getuuid_success": "L'UUID du DISK donné est : [%s]",
-  "command.ae2things.getuuid_fail_nouuid": "Erreur, le DISK donné est vide ou aucun UUID n'a été trouvé.",
-  "command.ae2things.getuuid_fail_notdisk": "Erreur, l'objet donné n'est pas un DISK."
+  "command.ae2things.getuuid_success": "L'UUID du DISK en main est : [%s]",
+  "command.ae2things.getuuid_fail_nouuid": "Erreur, le DISK en main est vide ou n'a pas d'UUID.",
+  "command.ae2things.getuuid_fail_notdisk": "Erreur, l'objet en main n'est pas un DISK."
 }
